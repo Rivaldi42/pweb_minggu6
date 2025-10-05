@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f4f6f9;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 400px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            font-size: 1.5rem;
+            font-weight: 500;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .sub-header {
+            font-size: 1rem;
+            color: #888;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .progress-bar {
+            height: 5px;
+            background: linear-gradient(to right, #ffb3b3, #ffcc66, #99cc33, #66ccff, #ff66cc);
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            margin-top: 5px;
+        }
+
+        .form-control:focus {
+            border-color: #66ccff;
+            outline: none;
+        }
+
+        .form-check {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .form-check-input {
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+
+        .form-check-label {
+            font-size: 0.875rem;
+            margin-left: 10px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            font-size: 1.1rem;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn-register {
+            background-color: #28a745;
+        }
+
+        .btn-signin {
+            background-color: #007bff;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .terms-link {
+            font-size: 0.875rem;
+            color: #007bff;
+        }
+
+        .terms-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        Please Sign Up
+    </div>
+    <div class="sub-header">
+        It's free and always will be.
+    </div>
+    <div class="progress-bar"></div>
+
+    <!-- Sign Up Form -->
+    <form>
+        <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" class="form-control" placeholder="First Name">
+        </div>
+
+        <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" class="form-control" placeholder="Last Name">
+        </div>
+
+        <div class="form-group">
+            <label for="displayName">Display Name</label>
+            <input type="text" id="displayName" class="form-control" placeholder="Display Name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="Email Address">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" class="form-control" placeholder="Password">
+        </div>
+
+        <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm Password">
+        </div>
+
+        <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="agree">
+            <label class="form-check-label" for="agree">I Agree</label>
+        </div>
+
+        <div class="form-group">
+            <button type="submit" class="btn btn-register">Register</button>
+        </div>
+
+        <div class="form-group text-center">
+            <a href="#" class="btn btn-signin">Sign In</a>
+        </div>
+
+        <div class="text-center">
+            <p>
+                By clicking Register, you agree to the <a href="#" class="terms-link">Terms and Conditions</a> set out by this site, including our Cookie Use.
+            </p>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
